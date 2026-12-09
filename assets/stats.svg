@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="136" viewBox="0 0 860 136" role="img" aria-label="Активность: 475 контрибуций за год, 2 дней подряд">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="136" viewBox="0 0 860 136" role="img" aria-label="Активность: 477 контрибуций за год, 0 дней подряд">
 <rect width="860" height="136" fill="#0a0c0f"/>
 <rect x="0" y="0" width="3" height="136" fill="#272d35"/>
 <rect x="0" y="0" width="3" height="76" fill="#19b9f1"/>
-<text x="36" y="60" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#f4f7fa">475</text>
+<text x="36" y="60" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#f4f7fa">477</text>
 <text x="36" y="82" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8d97a5">контрибуций за год</text>
-<text x="204" y="60" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#f4f7fa">2</text>
+<text x="204" y="60" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#f4f7fa">0</text>
 <text x="204" y="82" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8d97a5">дней подряд</text>
 <text x="372" y="60" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#f4f7fa">12</text>
 <text x="372" y="82" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8d97a5">лучшая серия</text>
@@ -20,5 +20,5 @@
 <rect x="720" y="73" width="15" height="27" rx="2" fill="#1c232b"/>
 <rect x="740" y="97" width="15" height="3" rx="2" fill="#1c232b"/>
 <rect x="760" y="94" width="15" height="6" rx="2" fill="#1c232b"/>
-<rect x="780" y="98" width="15" height="2" rx="2" fill="#19b9f1"/>
+<rect x="780" y="97" width="15" height="3" rx="2" fill="#19b9f1"/>
 </svg>
